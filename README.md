@@ -5,6 +5,7 @@ This repository is a log of my daily problem-solving journey focused on masterin
 ## 📅 Daily Problem Log
 | Day | Problem Title | Pattern/Concept | Code Link |
 | :---: | :--- | :--- | :---: |
+| 167 | 4 Sum | Arrays / Two Pointers / Sorting / Duplicate Skipping | [Link](https://github.com/hiten0010/DSA-Practice-CPP/blob/main/Arrays/four_sum.cpp) |
 | 165 | 3 Sum | Arrays / Two Pointers / Sorting / Duplicate Skipping | [Link](https://github.com/hiten0010/DSA-Practice-CPP/blob/main/Arrays/three_sum.cpp) |
 | 164 | Majority Element-II | Arrays / Boyer-Moore Voting / Optimal Space | [Link](https://github.com/hiten0010/DSA-Practice-CPP/blob/main/Arrays/majority_element_ii.cpp) |
 | 163 | Majority Element-I | Arrays / Boyer-Moore Voting / Optimal Space | [Link](https://github.com/hiten0010/DSA-Practice-CPP/blob/main/Arrays/majority_element_i.cpp) |
