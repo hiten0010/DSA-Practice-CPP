@@ -5,6 +5,7 @@ This repository is a log of my daily problem-solving journey focused on masterin
 ## 📅 Daily Problem Log
 | Day | Problem Title | Pattern/Concept | Code Link |
 | :---: | :--- | :--- | :---: |
+| 170 | Count Inversions | Arrays / Divide and Conquer / Merge Sort / Sorting | [Link](https://github.com/hiten0010/DSA-Practice-CPP/blob/main/Arrays/count__inversions.cpp) |
 | 169 | Trapping Rainwater | Arrays / Two Pointers / Prefix-Suffix Max / Constant Space | [Link](https://github.com/hiten0010/DSA-Practice-CPP/blob/main/Arrays/trapping_rainwater.cpp) |
 | 168 | Merge Two Sorted Arrays Without Extra Space | Arrays / Two Pointers / In-Place / Sorting | [Link](https://github.com/hiten0010/DSA-Practice-CPP/blob/main/Arrays/merge_two_sorted_arrays.cpp) |
 | 167 | 4 Sum | Arrays / Two Pointers / Sorting / Duplicate Skipping | [Link](https://github.com/hiten0010/DSA-Practice-CPP/blob/main/Arrays/four_sum.cpp) |
