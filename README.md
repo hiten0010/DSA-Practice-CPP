@@ -5,6 +5,7 @@ This repository is a log of my daily problem-solving journey focused on masterin
 ## 📅 Daily Problem Log
 | Day | Problem Title | Pattern/Concept | Code Link |
 | :---: | :--- | :--- | :---: |
+| 172 | Longest Consecutive Sequence in an Array | Arrays / Hash Set / Sequence / Linear Time | [Link](https://github.com/hiten0010/DSA-Practice-CPP/blob/main/Arrays/longest_consecutive_sequence.cpp) |
 | 171 | Reverse Pairs | Arrays / Divide and Conquer / Merge Sort / Two Pointers | [Link](https://github.com/hiten0010/DSA-Practice-CPP/blob/main/Arrays/reverse_pairs.cpp) |
 | 170 | Count Inversions | Arrays / Divide and Conquer / Merge Sort / Sorting | [Link](https://github.com/hiten0010/DSA-Practice-CPP/blob/main/Arrays/count__inversions.cpp) |
 | 169 | Trapping Rainwater | Arrays / Two Pointers / Prefix-Suffix Max / Constant Space | [Link](https://github.com/hiten0010/DSA-Practice-CPP/blob/main/Arrays/trapping_rainwater.cpp) |
