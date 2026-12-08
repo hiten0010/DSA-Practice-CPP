@@ -5,6 +5,7 @@ This repository is a log of my daily problem-solving journey focused on masterin
 ## 📅 Daily Problem Log
 | Day | Problem Title | Pattern/Concept | Code Link |
 | :---: | :--- | :--- | :---: |
+| 174 | Find Peak Element | Binary Search / Arrays / Slope / Logarithmic Time | [Link](https://github.com/hiten0010/DSA-Practice-CPP/blob/main/BinarySearch/find_peak_element.cpp) |
 | 173 | Count Subarrays with Given Sum | Arrays / Prefix Sum / Hash Map / Subarrays | [Link](https://github.com/hiten0010/DSA-Practice-CPP/blob/main/Arrays/count_subarrays_with_given_sum.cpp) |
 | 172 | Longest Consecutive Sequence in an Array | Arrays / Hash Set / Sequence / Linear Time | [Link](https://github.com/hiten0010/DSA-Practice-CPP/blob/main/Arrays/longest_consecutive_sequence.cpp) |
 | 171 | Reverse Pairs | Arrays / Divide and Conquer / Merge Sort / Two Pointers | [Link](https://github.com/hiten0010/DSA-Practice-CPP/blob/main/Arrays/reverse_pairs.cpp) |
