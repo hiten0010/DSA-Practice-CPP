@@ -5,6 +5,7 @@ This repository is a log of my daily problem-solving journey focused on masterin
 ## 📅 Daily Problem Log
 | Day | Problem Title | Pattern/Concept | Code Link |
 | :---: | :--- | :--- | :---: |
+| 176 | Search in 2D Matrix - II | Matrix / Binary Search / Staircase Search / 2D Array | [Link](https://github.com/hiten0010/DSA-Practice-CPP/blob/main/BinarySearch/search_in_2d_matrix_ii.cpp) |
 | 175 | Search in Rotated Sorted Array-II | Binary Search / Arrays / Rotated Array / Duplicates | [Link](https://github.com/hiten0010/DSA-Practice-CPP/blob/main/BinarySearch/search_in_rotated_sorted_array_ii.cpp) |
 | 174 | Find Peak Element | Binary Search / Arrays / Slope / Logarithmic Time | [Link](https://github.com/hiten0010/DSA-Practice-CPP/blob/main/BinarySearch/find_peak_element.cpp) |
 | 173 | Count Subarrays with Given Sum | Arrays / Prefix Sum / Hash Map / Subarrays | [Link](https://github.com/hiten0010/DSA-Practice-CPP/blob/main/Arrays/count_subarrays_with_given_sum.cpp) |
