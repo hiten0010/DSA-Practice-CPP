@@ -5,6 +5,7 @@ This repository is a log of my daily problem-solving journey focused on masterin
 ## 📅 Daily Problem Log
 | Day | Problem Title | Pattern/Concept | Code Link |
 | :---: | :--- | :--- | :---: |
+| 182 | Kth Element of 2 Sorted Arrays | Binary Search / Arrays / Partition / Logarithmic Search | [Link](https://github.com/hiten0010/DSA-Practice-CPP/blob/main/BinarySearch/kth_element_of_two_sorted_arrays.cpp) |
 | 181 | Matrix Median | Binary Search / Binary Search on Answer / Matrix / Upper Bound | [Link](https://github.com/hiten0010/DSA-Practice-CPP/blob/main/BinarySearch/matrix_median.cpp) |
 | 180 | Book Allocation Problem | Binary Search / Binary Search on Answer / Greedy / Allocation | [Link](https://github.com/hiten0010/DSA-Practice-CPP/blob/main/BinarySearch/book_allocation_problem.cpp) |
 | 179 | Aggressive Cows | Binary Search / Binary Search on Answer / Greedy / Sorting | [Link](https://github.com/hiten0010/DSA-Practice-CPP/blob/main/BinarySearch/aggressivee_cows.cpp) |
