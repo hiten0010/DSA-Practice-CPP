@@ -5,6 +5,7 @@ This repository is a log of my daily problem-solving journey focused on masterin
 ## 📅 Daily Problem Log
 | Day | Problem Title | Pattern/Concept | Code Link |
 | :---: | :--- | :--- | :---: |
+| 184 | Longest Substring Without Repeating Characters | Strings / Sliding Window / Two Pointers / Hashing | [Link](https://github.com/hiten0010/DSA-Practice-CPP/blob/main/Strings/longest_substring_without_repeating_characters.cpp) |
 | 183 | Median of 2 Sorted Arrays | Binary Search / Arrays / Partition / Logarithmic Search | [Link](https://github.com/hiten0010/DSA-Practice-CPP/blob/main/BinarySearch/median_of_two_sorted_arrays.cpp) |
 | 182 | Kth Element of 2 Sorted Arrays | Binary Search / Arrays / Partition / Logarithmic Search | [Link](https://github.com/hiten0010/DSA-Practice-CPP/blob/main/BinarySearch/kth_element_of_two_sorted_arrays.cpp) |
 | 181 | Matrix Median | Binary Search / Binary Search on Answer / Matrix / Upper Bound | [Link](https://github.com/hiten0010/DSA-Practice-CPP/blob/main/BinarySearch/matrix_median.cpp) |
