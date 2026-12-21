@@ -5,6 +5,7 @@ This repository is a log of my daily problem-solving journey focused on masterin
 ## 📅 Daily Problem Log
 | Day | Problem Title | Pattern/Concept | Code Link |
 | :---: | :--- | :--- | :---: |
+| 187 | Minimum Window Substring | Strings / Sliding Window / Two Pointers / Hashing | [Link](https://github.com/hiten0010/DSA-Practice-CPP/blob/main/Strings/minimum_window_substring.cpp) |
 | 186 | Longest Repeating Character Replacement | Strings / Sliding Window / Two Pointers / Hashing | [Link](https://github.com/hiten0010/DSA-Practice-CPP/blob/main/Strings/longest_repeating_character_replacement.cpp) |
 | 185 | Maximum Points You Can Obtain from Cards | Arrays / Sliding Window / Prefix-Suffix / Two Pointers | [Link](https://github.com/hiten0010/DSA-Practice-CPP/blob/main/Arrays/maximum_points_you_can_obtain_from_cards.cpp) |
 | 184 | Longest Substring Without Repeating Characters | Strings / Sliding Window / Two Pointers / Hashing | [Link](https://github.com/hiten0010/DSA-Practice-CPP/blob/main/Strings/longest_substring_without_repeating_characters.cpp) |
