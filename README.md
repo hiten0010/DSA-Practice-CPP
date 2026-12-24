@@ -5,7 +5,8 @@ This repository is a log of my daily problem-solving journey focused on masterin
 ## 📅 Daily Problem Log
 | Day | Problem Title | Pattern/Concept | Code Link |
 | :---: | :--- | :--- | :---: |
-| 188 | Count Number of Nice Subarrays | Arrays / Sliding Window / Two Pointers / Subarray Counting | [Link](https://github.com/hiten0010/DSA-Practice-CPP/blob/main/Arrays/count_number_of_nice_subarrays.cpp) |
+| 190 | Power Set | Recursion / Backtracking / Subsets | [Link](https://github.com/hiten0010/DSA-Practice-CPP/blob/main/Recursion/power_set.cpp) |
+| 189 | Count Number of Nice Subarrays | Arrays / Sliding Window / Two Pointers / Subarray Counting | [Link](https://github.com/hiten0010/DSA-Practice-CPP/blob/main/Arrays/count_number_of_nice_subarrays.cpp) |
 | 188 | Number of Substrings Containing All Three Characters | Strings / Sliding Window / Last-Seen Indexing / Counting | [Link](https://github.com/hiten0010/DSA-Practice-CPP/blob/main/Strings/number_of_substrings_containing_all_three_characters.cpp) |
 | 187 | Minimum Window Substring | Strings / Sliding Window / Two Pointers / Hashing | [Link](https://github.com/hiten0010/DSA-Practice-CPP/blob/main/Strings/minimum_window_substring.cpp) |
 | 186 | Longest Repeating Character Replacement | Strings / Sliding Window / Two Pointers / Hashing | [Link](https://github.com/hiten0010/DSA-Practice-CPP/blob/main/Strings/longest_repeating_character__replacement.cpp) |
