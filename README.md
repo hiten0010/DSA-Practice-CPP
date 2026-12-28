@@ -5,6 +5,7 @@ This repository is a log of my daily problem-solving journey focused on masterin
 ## 📅 Daily Problem Log
 | Day | Problem Title | Pattern/Concept | Code Link |
 | :---: | :--- | :--- | :---: |
+| 194 | Word Search | Backtracking / DFS / Matrix / Strings | [Link](https://github.com/hiten0010/DSA-Practice-CPP/blob/main/Backtracking/word__search.cpp) |
 | 193 | Palindrome Partitioning | Recursion / Backtracking / Strings / Palindrome | [Link](https://github.com/hiten0010/DSA-Practice-CPP/blob/main/Recursion/palindrome_partitioning.cpp) |
 | 192 | Combination Sum II | Recursion / Backtracking / Arrays / Sorting | [Link](https://github.com/hiten0010/DSA-Practice-CPP/blob/main/Recursion/combination_sum_ii.cpp) |
 | 191 | Letter Combinations of a Phone Number | Recursion / Backtracking / Strings | [Link](https://github.com/hiten0010/DSA-Practice-CPP/blob/main/Recursion/letter_combinations_of_a_phone_number.cpp) |
