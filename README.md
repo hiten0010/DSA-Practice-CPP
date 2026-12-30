@@ -5,6 +5,7 @@ This repository is a log of my daily problem-solving journey focused on masterin
 ## 📅 Daily Problem Log
 | Day | Problem Title | Pattern/Concept | Code Link |
 | :---: | :--- | :--- | :---: |
+| 196 | Sudoku Solver | Backtracking / Recursion / Matrix / Constraint Validation | [Link](https://github.com/hiten0010/DSA-Practice-CPP/blob/main/Backtracking/sudoku_solver.cpp) |
 | 195 | N Queen | Backtracking / Recursion / Matrix / Hashing | [Link](https://github.com/hiten0010/DSA-Practice-CPP/blob/main/Backtracking/n_queens.cpp) |
 | 194 | Word Search | Backtracking / DFS / Matrix / Strings | [Link](https://github.com/hiten0010/DSA-Practice-CPP/blob/main/Backtracking/word__search.cpp) |
 | 193 | Palindrome Partitioning | Recursion / Backtracking / Strings / Palindrome | [Link](https://github.com/hiten0010/DSA-Practice-CPP/blob/main/Recursion/palindrome_partitioning.cpp) |
