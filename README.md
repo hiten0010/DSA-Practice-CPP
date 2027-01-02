@@ -5,6 +5,7 @@ This repository is a log of my daily problem-solving journey focused on masterin
 ## 📅 Daily Problem Log
 | Day | Problem Title | Pattern/Concept | Code Link |
 | :---: | :--- | :--- | :---: |
+| 199 | Find the Starting Point in LL | LinkedList / Two Pointers / Floyd's Cycle Detection | [Link](https://github.com/hiten0010/DSA-Practice-CPP/blob/main/LinkedList/find_starting_point_in_ll.cpp) |
 | 198 | Remove Nth Node from Back of LL | LinkedList / Two Pointers / Fast & Slow Pointers | [Link](https://github.com/hiten0010/DSA-Practice-CPP/blob/main/LinkedList/remove_nth_node_from_end.cpp) |
 | 197 | Check if LL is Palindrome | LinkedList / Two Pointers / Fast & Slow Pointers / Reversal | [Link](https://github.com/hiten0010/DSA-Practice-CPP/blob/main/LinkedList/check_if_ll_is_palindrome.cpp) |
 | 196 | Sudoku Solver | Backtracking / Recursion / Matrix / Constraint Validation | [Link](https://github.com/hiten0010/DSA-Practice-CPP/blob/main/Backtracking/sudoku_solver.cpp) |
